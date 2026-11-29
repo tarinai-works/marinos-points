@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28 17:25",
-  "currentSeasonLabel": "2026 - 27 シーズン (16試合消化時点)",
+  "updated_at": "2026-11-29 21:20",
+  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
   "currentPoints": [
     0,
     0,
@@ -18,7 +18,7 @@
     14,
     15,
     18,
-    null,
+    21,
     null,
     null,
     null,
@@ -363,6 +363,25 @@
       },
       "match_num": 16,
       "cumulative_pts": 18
+    },
+    {
+      "section": "第17節",
+      "date": "11/29",
+      "kickoff": "15:00",
+      "stadium": "豊田スタジアム",
+      "opponent": "福岡",
+      "ha": "H",
+      "score": "1 - 0",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "和泉 竜司 後 9'"
+        ],
+        "opponent": []
+      },
+      "match_num": 17,
+      "cumulative_pts": 21
     }
   ],
   "avgPace": [

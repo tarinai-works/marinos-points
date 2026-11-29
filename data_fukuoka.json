@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28 17:26",
-  "currentSeasonLabel": "2026 - 27 シーズン (16試合消化時点)",
+  "updated_at": "2026-11-29 21:20",
+  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
   "currentPoints": [
     0,
     3,
@@ -18,7 +18,7 @@
     8,
     8,
     8,
-    null,
+    8,
     null,
     null,
     null,
@@ -362,6 +362,25 @@
         ]
       },
       "match_num": 16,
+      "cumulative_pts": 8
+    },
+    {
+      "section": "第17節",
+      "date": "11/29",
+      "kickoff": "15:00",
+      "stadium": "豊田スタジアム",
+      "opponent": "名古屋",
+      "ha": "A",
+      "score": "0 - 1",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [],
+        "opponent": [
+          "和泉 竜司 後 9'"
+        ]
+      },
+      "match_num": 17,
       "cumulative_pts": 8
     }
   ]

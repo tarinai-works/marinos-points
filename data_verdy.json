@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28 17:25",
-  "currentSeasonLabel": "2026 - 27 シーズン (16試合消化時点)",
+  "updated_at": "2026-11-29 21:20",
+  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
   "currentPoints": [
     1,
     1,
@@ -18,7 +18,7 @@
     14,
     15,
     15,
-    null,
+    15,
     null,
     null,
     null,
@@ -352,6 +352,27 @@
         ]
       },
       "match_num": 16,
+      "cumulative_pts": 15
+    },
+    {
+      "section": "第17節",
+      "date": "11/29",
+      "kickoff": "16:00",
+      "stadium": "町田GIONスタジアム",
+      "opponent": "町田",
+      "ha": "A",
+      "score": "1 - 4",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [
+          "白井 亮丞 後 5'"
+        ],
+        "opponent": [
+          "西村 拓真 前 3' ミッチェル デューク 前 15' テテ イェンギ 後 15' 44'"
+        ]
+      },
+      "match_num": 17,
       "cumulative_pts": 15
     }
   ]

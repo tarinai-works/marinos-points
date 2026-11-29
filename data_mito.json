@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28 17:26",
-  "currentSeasonLabel": "2026 - 27 シーズン (16試合消化時点)",
+  "updated_at": "2026-11-29 21:21",
+  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
   "currentPoints": [
     0,
     1,
@@ -18,7 +18,7 @@
     9,
     12,
     15,
-    null,
+    18,
     null,
     null,
     null,
@@ -373,6 +373,25 @@
       },
       "match_num": 16,
       "cumulative_pts": 15
+    },
+    {
+      "section": "第17節",
+      "date": "11/29",
+      "kickoff": "14:00",
+      "stadium": "水戸信用金庫スタジアム",
+      "opponent": "長崎",
+      "ha": "H",
+      "score": "1 - 0",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "木本 恭生 後 46'"
+        ],
+        "opponent": []
+      },
+      "match_num": 17,
+      "cumulative_pts": 18
     }
   ],
   "avgPace": [

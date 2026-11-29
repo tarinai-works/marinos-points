@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28 17:25",
-  "currentSeasonLabel": "2026 - 27 シーズン (15試合消化時点)",
+  "updated_at": "2026-11-29 21:19",
+  "currentSeasonLabel": "2026 - 27 シーズン (16試合消化時点)",
   "currentPoints": [
     3,
     4,
@@ -17,7 +17,7 @@
     12,
     12,
     12,
-    null,
+    15,
     null,
     null,
     null,
@@ -498,6 +498,27 @@
       },
       "match_num": 15,
       "cumulative_pts": 12
+    },
+    {
+      "section": "第17節",
+      "date": "11/29",
+      "kickoff": "15:00",
+      "stadium": "Uvanceとどろきスタジアム by Fujitsu",
+      "opponent": "川崎F",
+      "ha": "A",
+      "score": "2 - 1",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "フアンペ 後 10' デニス ヒュメット 後 31'"
+        ],
+        "opponent": [
+          "オウンゴール 前 44'"
+        ]
+      },
+      "match_num": 16,
+      "cumulative_pts": 15
     }
   ]
 }

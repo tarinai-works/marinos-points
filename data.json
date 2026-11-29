@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28 17:25",
-  "currentSeasonLabel": "2026 - 27 シーズン (16試合消化時点)",
+  "updated_at": "2026-11-29 21:19",
+  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
   "currentPoints": [
     0,
     3,
@@ -18,7 +18,7 @@
     22,
     23,
     26,
-    null,
+    27,
     null,
     null,
     null,
@@ -521,6 +521,27 @@
       },
       "match_num": 16,
       "cumulative_pts": 26
+    },
+    {
+      "section": "第17節",
+      "date": "11/29",
+      "kickoff": "14:00",
+      "stadium": "日産スタジアム",
+      "opponent": "FC東京",
+      "ha": "H",
+      "score": "1 - 1",
+      "result": "DRAW",
+      "pts": 1,
+      "scorers": {
+        "my_team": [
+          "二田 理央 前 13'"
+        ],
+        "opponent": [
+          "仲川 輝人 前 36'"
+        ]
+      },
+      "match_num": 17,
+      "cumulative_pts": 27
     }
   ]
 }
