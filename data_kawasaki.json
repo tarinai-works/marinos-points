@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 21:19",
-  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
+  "updated_at": "2026-12-04 20:31",
+  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
   "currentPoints": [
     1,
     2,
@@ -19,7 +19,7 @@
     25,
     28,
     28,
-    null,
+    28,
     null,
     null,
     null,
@@ -393,6 +393,25 @@
         ]
       },
       "match_num": 17,
+      "cumulative_pts": 28
+    },
+    {
+      "section": "第18節",
+      "date": "12/4",
+      "kickoff": "18:30",
+      "stadium": "MUFGスタジアム",
+      "opponent": "FC東京",
+      "ha": "A",
+      "score": "0 - 1",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [],
+        "opponent": [
+          "長倉 幹樹 前 45'"
+        ]
+      },
+      "match_num": 18,
       "cumulative_pts": 28
     }
   ],
