@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 21:19",
-  "currentSeasonLabel": "2026 - 27 シーズン (16試合消化時点)",
+  "updated_at": "2026-12-05 17:29",
+  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
   "currentPoints": [
     3,
     6,
@@ -18,7 +18,7 @@
     23,
     24,
     25,
-    null,
+    25,
     null,
     null,
     null,
@@ -526,6 +526,27 @@
         ]
       },
       "match_num": 16,
+      "cumulative_pts": 25
+    },
+    {
+      "section": "第18節",
+      "date": "12/5",
+      "kickoff": "13:00",
+      "stadium": "フクダ電子アリーナ",
+      "opponent": "千葉",
+      "ha": "A",
+      "score": "2 - 3",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [
+          "津久井 佳祐 前 42' 松本 遥翔 後 48'"
+        ],
+        "opponent": [
+          "日高 大 前 45' 津久井 匠海 後 5' ホシャ 後 50'"
+        ]
+      },
+      "match_num": 17,
       "cumulative_pts": 25
     }
   ]

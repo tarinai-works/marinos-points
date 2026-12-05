@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 21:20",
-  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
+  "updated_at": "2026-12-05 17:31",
+  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
   "currentPoints": [
     0,
     0,
@@ -19,7 +19,7 @@
     16,
     16,
     16,
-    null,
+    19,
     null,
     null,
     null,
@@ -380,6 +380,27 @@
       },
       "match_num": 17,
       "cumulative_pts": 16
+    },
+    {
+      "section": "第18節",
+      "date": "12/5",
+      "kickoff": "13:00",
+      "stadium": "フクダ電子アリーナ",
+      "opponent": "鹿島",
+      "ha": "H",
+      "score": "3 - 2",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "日高 大 前 45' 津久井 匠海 後 5' ホシャ 後 50'"
+        ],
+        "opponent": [
+          "津久井 佳祐 前 42' 松本 遥翔 後 48'"
+        ]
+      },
+      "match_num": 18,
+      "cumulative_pts": 19
     }
   ],
   "avgPace": [

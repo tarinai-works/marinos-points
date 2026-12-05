@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 21:20",
-  "currentSeasonLabel": "2026 - 27 シーズン (16試合消化時点)",
+  "updated_at": "2026-12-05 17:30",
+  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
   "currentPoints": [
     0,
     1,
@@ -18,7 +18,7 @@
     16,
     19,
     22,
-    null,
+    22,
     null,
     null,
     null,
@@ -366,6 +366,25 @@
         ]
       },
       "match_num": 16,
+      "cumulative_pts": 22
+    },
+    {
+      "section": "第18節",
+      "date": "12/5",
+      "kickoff": "14:00",
+      "stadium": "味の素スタジアム",
+      "opponent": "東京V",
+      "ha": "A",
+      "score": "0 - 1",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [],
+        "opponent": [
+          "一美 和成 後 5'"
+        ]
+      },
+      "match_num": 17,
       "cumulative_pts": 22
     }
   ],

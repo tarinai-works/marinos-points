@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 21:20",
-  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
+  "updated_at": "2026-12-05 17:30",
+  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
   "currentPoints": [
     3,
     3,
@@ -19,7 +19,7 @@
     14,
     14,
     14,
-    null,
+    15,
     null,
     null,
     null,
@@ -380,6 +380,27 @@
       },
       "match_num": 17,
       "cumulative_pts": 14
+    },
+    {
+      "section": "第18節",
+      "date": "12/5",
+      "kickoff": "15:00",
+      "stadium": "PEACE STADIUM Connected by SoftBank",
+      "opponent": "清水",
+      "ha": "H",
+      "score": "2 - 2",
+      "result": "DRAW",
+      "pts": 1,
+      "scorers": {
+        "my_team": [
+          "マテウス ジェズス 後 3' チアゴ サンタナ 後 12'"
+        ],
+        "opponent": [
+          "ジャーメイン 良 後 35'(PK) 50'"
+        ]
+      },
+      "match_num": 18,
+      "cumulative_pts": 15
     }
   ],
   "season2018": [

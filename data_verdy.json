@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 21:20",
-  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
+  "updated_at": "2026-12-05 17:29",
+  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
   "currentPoints": [
     1,
     1,
@@ -19,7 +19,7 @@
     15,
     15,
     15,
-    null,
+    18,
     null,
     null,
     null,
@@ -374,6 +374,25 @@
       },
       "match_num": 17,
       "cumulative_pts": 15
+    },
+    {
+      "section": "第18節",
+      "date": "12/5",
+      "kickoff": "14:00",
+      "stadium": "味の素スタジアム",
+      "opponent": "京都",
+      "ha": "H",
+      "score": "1 - 0",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "一美 和成 後 5'"
+        ],
+        "opponent": []
+      },
+      "match_num": 18,
+      "cumulative_pts": 18
     }
   ],
   "avgPace": [

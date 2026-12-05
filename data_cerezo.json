@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 21:20",
-  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
+  "updated_at": "2026-12-05 17:30",
+  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
   "currentPoints": [
     3,
     3,
@@ -19,7 +19,7 @@
     17,
     18,
     18,
-    null,
+    19,
     null,
     null,
     null,
@@ -380,6 +380,27 @@
       },
       "match_num": 17,
       "cumulative_pts": 18
+    },
+    {
+      "section": "第18節",
+      "date": "12/5",
+      "kickoff": "15:00",
+      "stadium": "YANMAR HANASAKA STADIUM",
+      "opponent": "水戸",
+      "ha": "H",
+      "score": "1 - 1",
+      "result": "DRAW",
+      "pts": 1,
+      "scorers": {
+        "my_team": [
+          "ハビ エルナンデス 後 41'"
+        ],
+        "opponent": [
+          "多田 圭佑 後 6'"
+        ]
+      },
+      "match_num": 18,
+      "cumulative_pts": 19
     }
   ],
   "avgPace": [

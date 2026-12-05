@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 21:19",
-  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
+  "updated_at": "2026-12-05 17:29",
+  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
   "currentPoints": [
     0,
     0,
@@ -19,7 +19,7 @@
     22,
     23,
     23,
-    null,
+    24,
     null,
     null,
     null,
@@ -546,6 +546,23 @@
       },
       "match_num": 17,
       "cumulative_pts": 23
+    },
+    {
+      "section": "第18節",
+      "date": "12/5",
+      "kickoff": "14:00",
+      "stadium": "埼玉スタジアム2002",
+      "opponent": "名古屋",
+      "ha": "H",
+      "score": "0 - 0",
+      "result": "DRAW",
+      "pts": 1,
+      "scorers": {
+        "my_team": [],
+        "opponent": []
+      },
+      "match_num": 18,
+      "cumulative_pts": 24
     }
   ]
 }
