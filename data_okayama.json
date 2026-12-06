@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 17:31",
-  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
+  "updated_at": "2026-12-06 21:57",
+  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
   "currentPoints": [
     0,
     3,
@@ -19,7 +19,7 @@
     20,
     23,
     24,
-    null,
+    25,
     null,
     null,
     null,
@@ -382,6 +382,27 @@
       },
       "match_num": 17,
       "cumulative_pts": 24
+    },
+    {
+      "section": "第18節",
+      "date": "12/6",
+      "kickoff": "16:00",
+      "stadium": "町田GIONスタジアム",
+      "opponent": "町田",
+      "ha": "A",
+      "score": "1 - 1",
+      "result": "DRAW",
+      "pts": 1,
+      "scorers": {
+        "my_team": [
+          "河野 孝汰 後 43'"
+        ],
+        "opponent": [
+          "谷 晃生 後 47'"
+        ]
+      },
+      "match_num": 18,
+      "cumulative_pts": 25
     }
   ],
   "season2025": [

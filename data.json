@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 17:28",
-  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
+  "updated_at": "2026-12-06 21:55",
+  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
   "currentPoints": [
     0,
     3,
@@ -19,7 +19,7 @@
     23,
     26,
     27,
-    null,
+    28,
     null,
     null,
     null,
@@ -542,6 +542,23 @@
       },
       "match_num": 17,
       "cumulative_pts": 27
+    },
+    {
+      "section": "第18節",
+      "date": "12/6",
+      "kickoff": "15:00",
+      "stadium": "パナソニック スタジアム 吹田",
+      "opponent": "G大阪",
+      "ha": "A",
+      "score": "0 - 0",
+      "result": "DRAW",
+      "pts": 1,
+      "scorers": {
+        "my_team": [],
+        "opponent": []
+      },
+      "match_num": 18,
+      "cumulative_pts": 28
     }
   ]
 }
