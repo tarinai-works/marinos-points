@@ -1,3 +1,4 @@
+import copy
 import json
 import os
 import re
@@ -313,7 +314,7 @@ def fetch_team_matches(team_cfg, existing_matches_dict):
         if ym <= current_ym:
             candidate_months.append(str(ym))
 
-    matches_dict = dict(existing_matches_dict)
+    matches_dict = copy.deepcopy(existing_matches_dict)
 
     for month_str in candidate_months:
         url = f"{base_url}?gk=2&month={month_str}"
@@ -435,6 +436,9 @@ def process_team(team_cfg):
     with open(file_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
+    # 変更検知用に updated_at を除いた更新前データを保持
+    before_compare = {k: v for k, v in copy.deepcopy(data).items() if k != "updated_at"}
+
     existing_matches = data.get("matches", [])
     existing_matches_dict = {}
     for m in existing_matches:
@@ -461,10 +465,17 @@ def process_team(team_cfg):
         data["currentPoints"] = cumulative
         data["currentSeasonLabel"] = f"2026 - 27 シーズン ({len(match_list)}試合消化時点)"
         data["matches"] = match_list
+
+        after_compare = {k: v for k, v in data.items() if k != "updated_at"}
+        if before_compare == after_compare:
+            print(f"[{team_cfg['name']}] データに変更がないため更新日時を維持してスキップ")
+            return
+
         data["updated_at"] = datetime.now(JST).strftime("%Y-%m-%d %H:%M")
         print(f"[{team_cfg['name']}] 正常更新: 累計勝ち点 {cur}")
     else:
         print(f"[{team_cfg['name']}] 取得結果が0件のため既存データを維持")
+        return
 
     with open(file_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
