@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 21:56",
-  "currentSeasonLabel": "2026 - 27 シーズン (17試合消化時点)",
+  "updated_at": "2026-12-12 19:16",
+  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
   "currentPoints": [
     3,
     6,
@@ -19,7 +19,7 @@
     30,
     33,
     34,
-    null,
+    37,
     null,
     null,
     null,
@@ -374,6 +374,27 @@
       },
       "match_num": 17,
       "cumulative_pts": 34
+    },
+    {
+      "section": "第19節",
+      "date": "12/12",
+      "kickoff": "14:00",
+      "stadium": "町田GIONスタジアム",
+      "opponent": "C大阪",
+      "ha": "A",
+      "score": "2 - 1",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "ミッチェル デューク 後 3' 18'"
+        ],
+        "opponent": [
+          "阪田 澪哉 前 5'"
+        ]
+      },
+      "match_num": 18,
+      "cumulative_pts": 37
     }
   ],
   "season2024": [
