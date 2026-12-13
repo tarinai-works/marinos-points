@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 21:56",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-13 18:42",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     3,
     6,
@@ -20,7 +20,7 @@
     32,
     32,
     32,
-    null,
+    35,
     null,
     null,
     null,
@@ -393,6 +393,27 @@
       },
       "match_num": 18,
       "cumulative_pts": 32
+    },
+    {
+      "section": "第19節",
+      "date": "12/13",
+      "kickoff": "14:00",
+      "stadium": "エディオンピースウイング広島",
+      "opponent": "鹿島",
+      "ha": "H",
+      "score": "3 - 1",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "鈴木 章斗 後 9'(PK) 川辺 駿 後 32' 鮎川 峻 後 34'"
+        ],
+        "opponent": [
+          "ヤン マテウス 前 45'"
+        ]
+      },
+      "match_num": 19,
+      "cumulative_pts": 35
     }
   ],
   "avgPace": [

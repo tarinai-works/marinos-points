@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 21:56",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-13 18:43",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     0,
     3,
@@ -20,7 +20,7 @@
     8,
     8,
     8,
-    null,
+    8,
     null,
     null,
     null,
@@ -400,6 +400,27 @@
         ]
       },
       "match_num": 18,
+      "cumulative_pts": 8
+    },
+    {
+      "section": "第19節",
+      "date": "12/13",
+      "kickoff": "15:00",
+      "stadium": "ベスト電器スタジアム",
+      "opponent": "FC東京",
+      "ha": "H",
+      "score": "1 - 3",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [
+          "奥野 耕平 後 4'"
+        ],
+        "opponent": [
+          "俵積田 晃太 後 15' 安斎 颯馬 後 21'(PK) 45'"
+        ]
+      },
+      "match_num": 19,
       "cumulative_pts": 8
     }
   ],

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 21:56",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-13 18:42",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     0,
     1,
@@ -20,7 +20,7 @@
     37,
     38,
     41,
-    null,
+    44,
     null,
     null,
     null,
@@ -391,6 +391,27 @@
       },
       "match_num": 18,
       "cumulative_pts": 41
+    },
+    {
+      "section": "第19節",
+      "date": "12/13",
+      "kickoff": "15:00",
+      "stadium": "ベスト電器スタジアム",
+      "opponent": "福岡",
+      "ha": "A",
+      "score": "3 - 1",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "俵積田 晃太 後 15' 安斎 颯馬 後 21'(PK) 45'"
+        ],
+        "opponent": [
+          "奥野 耕平 後 4'"
+        ]
+      },
+      "match_num": 19,
+      "cumulative_pts": 44
     }
   ],
   "avgPace": [

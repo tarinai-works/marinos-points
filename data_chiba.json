@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 21:57",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-13 18:43",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     0,
     0,
@@ -20,7 +20,7 @@
     16,
     16,
     19,
-    null,
+    22,
     null,
     null,
     null,
@@ -401,6 +401,27 @@
       },
       "match_num": 18,
       "cumulative_pts": 19
+    },
+    {
+      "section": "第19節",
+      "date": "12/13",
+      "kickoff": "14:00",
+      "stadium": "サンガスタジアム by KYOCERA",
+      "opponent": "京都",
+      "ha": "A",
+      "score": "3 - 1",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "矢村 健 前 2' 姫野 誠 前 30' エリソン 後 47'"
+        ],
+        "opponent": [
+          "奥川 雅也 後 29'(PK)"
+        ]
+      },
+      "match_num": 19,
+      "cumulative_pts": 22
     }
   ],
   "avgPace": [

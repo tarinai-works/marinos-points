@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 21:55",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-13 18:41",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     0,
     3,
@@ -20,7 +20,7 @@
     26,
     27,
     28,
-    null,
+    31,
     null,
     null,
     null,
@@ -559,6 +559,25 @@
       },
       "match_num": 18,
       "cumulative_pts": 28
+    },
+    {
+      "section": "第19節",
+      "date": "12/13",
+      "kickoff": "13:00",
+      "stadium": "日産スタジアム",
+      "opponent": "長崎",
+      "ha": "H",
+      "score": "1 - 0",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "谷村 海那 前 47'"
+        ],
+        "opponent": []
+      },
+      "match_num": 19,
+      "cumulative_pts": 31
     }
   ]
 }
