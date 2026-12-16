@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 19:16",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-16 21:26",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     3,
     6,
@@ -20,7 +20,7 @@
     33,
     34,
     37,
-    null,
+    37,
     null,
     null,
     null,
@@ -394,6 +394,25 @@
         ]
       },
       "match_num": 18,
+      "cumulative_pts": 37
+    },
+    {
+      "section": "第16節",
+      "date": "12/16",
+      "kickoff": "19:00",
+      "stadium": "町田GIONスタジアム",
+      "opponent": "鹿島",
+      "ha": "A",
+      "score": "0 - 1",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [],
+        "opponent": [
+          "レオ セアラ 後 22'"
+        ]
+      },
+      "match_num": 19,
       "cumulative_pts": 37
     }
   ],

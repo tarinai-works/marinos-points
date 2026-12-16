@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 19:16",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-16 21:25",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     3,
     4,
@@ -20,7 +20,7 @@
     15,
     16,
     19,
-    null,
+    22,
     null,
     null,
     null,
@@ -555,6 +555,25 @@
       },
       "match_num": 18,
       "cumulative_pts": 19
+    },
+    {
+      "section": "第16節",
+      "date": "12/16",
+      "kickoff": "19:00",
+      "stadium": "パナソニック スタジアム 吹田",
+      "opponent": "柏",
+      "ha": "H",
+      "score": "1 - 0",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "デニス ヒュメット 後 28'"
+        ],
+        "opponent": []
+      },
+      "match_num": 19,
+      "cumulative_pts": 22
     }
   ]
 }

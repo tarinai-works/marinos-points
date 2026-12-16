@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 18:42",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-16 21:27",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     3,
     6,
@@ -20,7 +20,7 @@
     34,
     37,
     38,
-    null,
+    38,
     null,
     null,
     null,
@@ -398,6 +398,25 @@
         "opponent": []
       },
       "match_num": 18,
+      "cumulative_pts": 38
+    },
+    {
+      "section": "第16節",
+      "date": "12/16",
+      "kickoff": "19:00",
+      "stadium": "パナソニック スタジアム 吹田",
+      "opponent": "G大阪",
+      "ha": "A",
+      "score": "0 - 1",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [],
+        "opponent": [
+          "デニス ヒュメット 後 28'"
+        ]
+      },
+      "match_num": 19,
       "cumulative_pts": 38
     }
   ],
