@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 18:42",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:02",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     3,
     6,
@@ -21,7 +21,7 @@
     32,
     32,
     35,
-    null,
+    38,
     null,
     null,
     null,
@@ -414,6 +414,25 @@
       },
       "match_num": 19,
       "cumulative_pts": 35
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "14:00",
+      "stadium": "",
+      "opponent": "名古屋",
+      "ha": "A",
+      "score": "4 - 0",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "鮎川 峻 前 13' 川辺 駿 前 24' 鈴木 章斗 前 29' セバスティアン アレー 前 50'"
+        ],
+        "opponent": []
+      },
+      "match_num": 20,
+      "cumulative_pts": 38
     }
   ],
   "avgPace": [

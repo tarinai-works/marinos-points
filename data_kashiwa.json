@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 21:27",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:03",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     3,
     6,
@@ -21,7 +21,7 @@
     37,
     38,
     38,
-    null,
+    38,
     null,
     null,
     null,
@@ -417,6 +417,25 @@
         ]
       },
       "match_num": 19,
+      "cumulative_pts": 38
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "16:00",
+      "stadium": "Uvanceとどろきスタジアム by Fujitsu",
+      "opponent": "川崎F",
+      "ha": "A",
+      "score": "0 - 4",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [],
+        "opponent": [
+          "伊藤 達哉 後 1' 14' 脇坂 泰斗 後 9' マルシーニョ 後 50'"
+        ]
+      },
+      "match_num": 20,
       "cumulative_pts": 38
     }
   ],

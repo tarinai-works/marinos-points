@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 18:42",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-19 18:03",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     0,
     1,
@@ -20,7 +20,7 @@
     22,
     22,
     22,
-    null,
+    25,
     null,
     null,
     null,
@@ -407,6 +407,27 @@
       },
       "match_num": 18,
       "cumulative_pts": 22
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "13:00",
+      "stadium": "サンガスタジアム by KYOCERA",
+      "opponent": "岡山",
+      "ha": "H",
+      "score": "5 - 1",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "ジョアン ペドロ 前 50' ラファエル エリアス 後 1' 新井 晴樹 後 21' 奥川 雅也 後 26' 平岡 大陽 後 48'"
+        ],
+        "opponent": [
+          "佐藤 凌我 後 32'"
+        ]
+      },
+      "match_num": 19,
+      "cumulative_pts": 25
     }
   ],
   "avgPace": [

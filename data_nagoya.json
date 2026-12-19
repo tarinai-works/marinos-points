@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 18:42",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:03",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     0,
     0,
@@ -21,7 +21,7 @@
     21,
     22,
     23,
-    null,
+    23,
     null,
     null,
     null,
@@ -419,6 +419,25 @@
         ]
       },
       "match_num": 19,
+      "cumulative_pts": 23
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "14:00",
+      "stadium": "豊田スタジアム",
+      "opponent": "広島",
+      "ha": "H",
+      "score": "0 - 4",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [],
+        "opponent": [
+          "鮎川 峻 前 13' 川辺 駿 前 24' 鈴木 章斗 前 29' セバスティアン アレー 前 50'"
+        ]
+      },
+      "match_num": 20,
       "cumulative_pts": 23
     }
   ],

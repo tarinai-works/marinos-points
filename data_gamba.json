@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 21:25",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:01",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     3,
     4,
@@ -21,7 +21,7 @@
     16,
     19,
     22,
-    null,
+    25,
     null,
     null,
     null,
@@ -574,6 +574,25 @@
       },
       "match_num": 19,
       "cumulative_pts": 22
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "16:00",
+      "stadium": "町田GIONスタジアム",
+      "opponent": "町田",
+      "ha": "H",
+      "score": "1 - 0",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "イッサム ジェバリ 後 42'"
+        ],
+        "opponent": []
+      },
+      "match_num": 20,
+      "cumulative_pts": 25
     }
   ]
 }

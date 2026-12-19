@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 19:16",
-  "currentSeasonLabel": "2026 - 27 シーズン (18試合消化時点)",
+  "updated_at": "2026-12-19 18:02",
+  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
   "currentPoints": [
     3,
     4,
@@ -20,7 +20,7 @@
     30,
     33,
     33,
-    null,
+    36,
     null,
     null,
     null,
@@ -401,6 +401,27 @@
       },
       "match_num": 18,
       "cumulative_pts": 33
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "15:00",
+      "stadium": "ノエビアスタジアム神戸",
+      "opponent": "横浜FM",
+      "ha": "H",
+      "score": "2 - 1",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "マテウス トゥーレル 前 29' 武藤 嘉紀 後 6'"
+        ],
+        "opponent": [
+          "二田 理央 前 6'"
+        ]
+      },
+      "match_num": 19,
+      "cumulative_pts": 36
     }
   ],
   "avgPace": [

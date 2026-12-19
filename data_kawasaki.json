@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 18:42",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:02",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     1,
     2,
@@ -21,7 +21,7 @@
     28,
     28,
     31,
-    null,
+    34,
     null,
     null,
     null,
@@ -432,6 +432,25 @@
       },
       "match_num": 19,
       "cumulative_pts": 31
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "16:00",
+      "stadium": "Uvanceとどろきスタジアム by Fujitsu",
+      "opponent": "柏",
+      "ha": "H",
+      "score": "4 - 0",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "伊藤 達哉 後 1' 14' 脇坂 泰斗 後 9' マルシーニョ 後 50'"
+        ],
+        "opponent": []
+      },
+      "match_num": 20,
+      "cumulative_pts": 34
     }
   ],
   "avgPace": [

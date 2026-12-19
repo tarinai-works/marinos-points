@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 18:43",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:04",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     3,
     3,
@@ -21,7 +21,7 @@
     14,
     15,
     15,
-    null,
+    16,
     null,
     null,
     null,
@@ -420,6 +420,27 @@
       },
       "match_num": 19,
       "cumulative_pts": 15
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "14:30",
+      "stadium": "PEACE STADIUM Connected by SoftBank",
+      "opponent": "浦和",
+      "ha": "H",
+      "score": "1 - 1",
+      "result": "DRAW",
+      "pts": 1,
+      "scorers": {
+        "my_team": [
+          "保田 堅心 後 21'"
+        ],
+        "opponent": [
+          "渡邊 凌磨 前 45'"
+        ]
+      },
+      "match_num": 20,
+      "cumulative_pts": 16
     }
   ],
   "season2018": [

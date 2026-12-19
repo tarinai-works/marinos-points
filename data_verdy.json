@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 19:16",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:03",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     1,
     1,
@@ -21,7 +21,7 @@
     15,
     18,
     18,
-    null,
+    18,
     null,
     null,
     null,
@@ -411,6 +411,27 @@
         ]
       },
       "match_num": 19,
+      "cumulative_pts": 18
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "15:00",
+      "stadium": "MUFGスタジアム",
+      "opponent": "鹿島",
+      "ha": "A",
+      "score": "1 - 2",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [
+          "オウンゴール 後 20'"
+        ],
+        "opponent": [
+          "レオ セアラ 前 20' 松村 優太 前 38'"
+        ]
+      },
+      "match_num": 20,
       "cumulative_pts": 18
     }
   ],

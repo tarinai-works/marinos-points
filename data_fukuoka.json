@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 18:43",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:03",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     0,
     3,
@@ -21,7 +21,7 @@
     8,
     8,
     8,
-    null,
+    9,
     null,
     null,
     null,
@@ -422,6 +422,27 @@
       },
       "match_num": 19,
       "cumulative_pts": 8
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "14:30",
+      "stadium": "ベスト電器スタジアム",
+      "opponent": "清水",
+      "ha": "H",
+      "score": "1 - 1",
+      "result": "DRAW",
+      "pts": 1,
+      "scorers": {
+        "my_team": [
+          "碓井 聖生 後 28'"
+        ],
+        "opponent": [
+          "ジャーメイン 良 後 31'"
+        ]
+      },
+      "match_num": 20,
+      "cumulative_pts": 9
     }
   ],
   "avgPace": [

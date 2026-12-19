@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 18:43",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:04",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     0,
     0,
@@ -21,7 +21,7 @@
     16,
     19,
     22,
-    null,
+    25,
     null,
     null,
     null,
@@ -422,6 +422,25 @@
       },
       "match_num": 19,
       "cumulative_pts": 22
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "13:00",
+      "stadium": "フクダ電子アリーナ",
+      "opponent": "C大阪",
+      "ha": "H",
+      "score": "1 - 0",
+      "result": "WIN",
+      "pts": 3,
+      "scorers": {
+        "my_team": [
+          "ンドカ ボニフェイス 後 7'"
+        ],
+        "opponent": []
+      },
+      "match_num": 20,
+      "cumulative_pts": 25
     }
   ],
   "avgPace": [

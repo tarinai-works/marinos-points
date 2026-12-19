@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 19:17",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:03",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     3,
     3,
@@ -21,7 +21,7 @@
     18,
     19,
     19,
-    null,
+    19,
     null,
     null,
     null,
@@ -421,6 +421,25 @@
         ]
       },
       "match_num": 19,
+      "cumulative_pts": 19
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "13:00",
+      "stadium": "フクダ電子アリーナ",
+      "opponent": "千葉",
+      "ha": "A",
+      "score": "0 - 1",
+      "result": "LOSE",
+      "pts": 0,
+      "scorers": {
+        "my_team": [],
+        "opponent": [
+          "ンドカ ボニフェイス 後 7'"
+        ]
+      },
+      "match_num": 20,
       "cumulative_pts": 19
     }
   ],

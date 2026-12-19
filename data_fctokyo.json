@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 18:42",
-  "currentSeasonLabel": "2026 - 27 シーズン (19試合消化時点)",
+  "updated_at": "2026-12-19 18:02",
+  "currentSeasonLabel": "2026 - 27 シーズン (20試合消化時点)",
   "currentPoints": [
     0,
     1,
@@ -21,7 +21,7 @@
     38,
     41,
     44,
-    null,
+    45,
     null,
     null,
     null,
@@ -412,6 +412,23 @@
       },
       "match_num": 19,
       "cumulative_pts": 44
+    },
+    {
+      "section": "第20節",
+      "date": "12/19",
+      "kickoff": "14:00",
+      "stadium": "",
+      "opponent": "水戸",
+      "ha": "A",
+      "score": "0 - 0",
+      "result": "DRAW",
+      "pts": 1,
+      "scorers": {
+        "my_team": [],
+        "opponent": []
+      },
+      "match_num": 20,
+      "cumulative_pts": 45
     }
   ],
   "avgPace": [
